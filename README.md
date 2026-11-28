@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pro-Bandey&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Pro-Bandey&style=for-the-badge&color=FF9900" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/Pro-Bandey?style=for-the-badge" alt="Followers" />
   <img src="https://img.shields.io/github/stars/Pro-Bandey?style=for-the-badge" alt="Stars" />
 </p>
